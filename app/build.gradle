@@ -1,0 +1,20 @@
+plugins { id 'com.android.application' }
+
+def signingPropertiesFile = rootProject.file('keystore.properties')
+def signingProperties = new Properties()
+if (signingPropertiesFile.exists()) signingProperties.load(new FileInputStream(signingPropertiesFile))
+
+android { namespace 'com.example.frostedmusicwidget'; compileSdk 35
+    defaultConfig { applicationId 'com.example.frostedmusicwidget'; minSdk 26; targetSdk 35; versionCode 1; versionName '1.0' }
+    signingConfigs {
+        release {
+            if (signingPropertiesFile.exists()) {
+                storeFile rootProject.file(signingProperties['storeFile'])
+                storePassword signingProperties['storePassword']
+                keyAlias signingProperties['keyAlias']
+                keyPassword signingProperties['keyPassword']
+            }
+        }
+    }
+    buildTypes { release { minifyEnabled false; signingConfig signingConfigs.release } }
+}

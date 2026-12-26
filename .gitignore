@@ -1,0 +1,12 @@
+.gradle/
+.android-sdk/
+.toolchain/
+build/
+app/build/
+keystore.properties
+*.jks
+*.keystore
+outputs/
+local.properties
+.idea/
+*.iml

@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="24dp" android:gravity="center" android:orientation="vertical" android:background="#EEE9FF">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="雾紫音乐小组件" android:textSize="24sp" android:textStyle="bold" android:textColor="#403957"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="添加桌面小组件后，开启通知读取权限即可同步网易云音乐的歌名、歌手和封面。" android:textSize="16sp" android:textColor="#5E5870"/>
+    <Button android:id="@+id/notification_access" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="开启通知读取权限"/>
+</LinearLayout>
